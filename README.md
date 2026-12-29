@@ -1,4 +1,4 @@
-# Miqyas Tech | مِقياس تك
+# Quantbado Tech | كوانت بادو تك
 
 Public editorial content for https://quantbado.online/. No credentials or server configuration belong here.
 
